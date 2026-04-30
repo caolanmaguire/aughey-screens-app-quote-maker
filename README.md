@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="TrialSight.png" alt="TrialSight Logo" width="400"/>
+  <img src="assets/TrialSight.png" alt="TrialSight Logo" width="400"/>
 </p>
 
 <h1 align="center">TrialSight</h1>
